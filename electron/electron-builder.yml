@@ -1,0 +1,32 @@
+# Windows: a one-click installer per user (no admin, installs in %LOCALAPPDATA%\Programs). Updates come from the
+# public repo fren-huehuehue/Flamekeeper-releases (source and installers). build.cmd builds with
+# --publish never; the release is uploaded with gh (see README).
+appId: app.flamekeeper
+productName: Flamekeeper
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**
+  - dist-electron/**
+  # Source maps hold the full source with its comments; they stay out of the installer
+  - "!**/*.map"
+  - package.json
+extraResources:
+  - from: cli
+    to: cli
+win:
+  target: nsis
+  icon: build/icon.ico
+nsis:
+  oneClick: true
+  perMachine: false
+  artifactName: Flamekeeper-setup.exe
+  shortcutName: Flamekeeper
+  uninstallDisplayName: Flamekeeper
+  createDesktopShortcut: true
+publish:
+  provider: github
+  owner: fren-huehuehue
+  repo: Flamekeeper-releases
+  releaseType: release

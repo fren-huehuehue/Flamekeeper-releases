@@ -1,0 +1,44 @@
+{
+  "name": "flamekeeper",
+  "productName": "Flamekeeper",
+  "version": "0.9.16",
+  "description": "Manage an Enshrouded dedicated server: settings, start/stop, backups and updates",
+  "author": "Flamekeeper contributors",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "dist-electron/main.cjs",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.node.json --noEmit",
+    "build:main": "node scripts/build-main.mjs",
+    "build:web": "vite build",
+    "build": "npm run typecheck && npm run build:main && npm run build:web",
+    "start": "electron .",
+    "test": "vitest run",
+    "dist": "npm run build && electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "@peculiar/x509": "^1.14.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "electron": "45.8.2",
+    "electron-builder": "^26.15.3",
+    "electron-updater": "^6.8.11",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.2",
+    "lucide-react": "^1.61.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "reflect-metadata": "^0.2.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.0.5"
+  },
+  "allowScripts": {
+    "electron@45.8.2": true,
+    "esbuild@0.28.2": true,
+    "electron-winstaller": false
+  }
+}

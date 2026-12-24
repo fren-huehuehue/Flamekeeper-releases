@@ -9,6 +9,19 @@ and manage the server from another PC.
 
 Flamekeeper is not made by or affiliated with Keen Games. Enshrouded is a trademark of Keen Games GmbH.
 
+Flamekeeper is free, [open source](docs/development.md) ([MIT license](LICENSE)) and provided as is, without any warranty.
+You use it at your own risk; keep your own backups. Only pair PCs of people you fully trust: a paired PC has full
+control over the server and over what Flamekeeper runs on that PC.
+
+> **No liability, no promise of updates.** Flamekeeper is built on software made by others (Electron, npm packages,
+> SteamCMD, EML). A security hole can turn up in any of these, or in Flamekeeper itself, at any time, also through a
+> later update. The maker is not responsible or liable for that or for any damage that comes from it, as far as the law
+> allows. Fixes and updates may come when there is time for them, but nobody should count on it. More in
+> [SECURITY.md](SECURITY.md).
+
+Do you like Flamekeeper? You can **[support me on Ko-fi](https://ko-fi.com/akapersuasive)**. It is a voluntary gift:
+Flamekeeper stays free, and a gift doesn't buy support or extra features.
+
 ---
 
 ## Contents
