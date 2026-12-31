@@ -1,7 +1,7 @@
 {
   "name": "flamekeeper",
   "productName": "Flamekeeper",
-  "version": "0.9.16",
+  "version": "0.9.17",
   "description": "Manage an Enshrouded dedicated server: settings, start/stop, backups and updates",
   "author": "Flamekeeper contributors",
   "license": "MIT",
